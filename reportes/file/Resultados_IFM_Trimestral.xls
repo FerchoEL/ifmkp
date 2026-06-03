@@ -1,0 +1,90 @@
+<table border='1' class='table_design' id='report_ins_x_dir'><tr>
+      <th Colspan='2'></th>
+      <th>ULT. 3 MESES</th>
+      <th Colspan='4'></th>
+      
+      </tr><tr>
+      <th>GRANEL</th>
+      <th Colspan='6'></th>
+      </tr><tr>
+      <th>Direccion</th>
+      <th>Total flota</th>
+      <th>Tipo de vehiculo</th>
+      <th>Inspeccionadas</th>
+      <th>No aprobadas</th>
+      <th>Pendientes</th>
+      <th>Inspeccionadas en el mes</th>
+      <th>Avance</th>
+      </tr><tr><td>BAJA CALIFORNIA</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 15, Camioneta: 0, Full: 3 </td><td>18 </td><td>0</td><td>=B4-D4</td><td>0</td><td>=+(B4-F4)/B4</td></tr><tr><td>BAJA CALIFORNIA SUR</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 1, Camioneta: 0, Full: 2 </td><td>3 </td><td>0</td><td>=B5-D5</td><td>0</td><td>=+(B5-F5)/B5</td></tr><tr><td>CENTRO NTE</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 6, Camioneta: 0, Full: 2 </td><td>8 </td><td>0</td><td>=B6-D6</td><td>0</td><td>=+(B6-F6)/B6</td></tr><tr><td>GOLFO NORTE</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 9, Camioneta: 0, Full: 6 </td><td>15 </td><td>0</td><td>=B7-D7</td><td>0</td><td>=+(B7-F7)/B7</td></tr><tr><td>JALISCO-COLIMA-NAYARIT</td><td> </td><td> Torton: 4, Rabon: 0, Sencillo: 20, Camioneta: 0, Full: 0 </td><td>24 </td><td>0</td><td>=B8-D8</td><td>0</td><td>=+(B8-F8)/B8</td></tr><tr><td>LAGUNA</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 16, Camioneta: 0, Full: 1 </td><td>17 </td><td>0</td><td>=B9-D9</td><td>0</td><td>=+(B9-F9)/B9</td></tr><tr><td>METRO</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 5, Camioneta: 0, Full: 9 </td><td>14 </td><td>0</td><td>=B10-D10</td><td>0</td><td>=+(B10-F10)/B10</td></tr><tr><td>MICHOACAN</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 8, Camioneta: 0, Full: 0 </td><td>8 </td><td>0</td><td>=B11-D11</td><td>0</td><td>=+(B11-F11)/B11</td></tr><tr><td>NORESTE</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 18, Camioneta: 0, Full: 17 </td><td>35 </td><td>1</td><td>=B12-D12</td><td>0</td><td>=+(B12-F12)/B12</td></tr><tr><td>OAXACA</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 21, Camioneta: 0, Full: 14 </td><td>35 </td><td>10</td><td>=B13-D13</td><td>0</td><td>=+(B13-F13)/B13</td></tr><tr><td>PENINSULA</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 1, Camioneta: 0, Full: 17 </td><td>18 </td><td>2</td><td>=B14-D14</td><td>0</td><td>=+(B14-F14)/B14</td></tr><tr><td>PUEBLA-TLAXCALA-VERACRUZ CENTRO</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 27, Camioneta: 0, Full: 7 </td><td>34 </td><td>5</td><td>=B15-D15</td><td>0</td><td>=+(B15-F15)/B15</td></tr><tr><td>SONORA-SINALOA</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 4, Camioneta: 0, Full: 5 </td><td>9 </td><td>1</td><td>=B16-D16</td><td>0</td><td>=+(B16-F16)/B16</td></tr><tr><td>VERACRUZ SUR-TABASCO-CHIAPAS</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 10, Camioneta: 0, Full: 11 </td><td>21 </td><td>2</td><td>=B17-D17</td><td>0</td><td>=+(B17-F17)/B17</td></tr><tr>
+        <td colspan='7'><br></td>
+        </tr><tr>
+      <th>AGREGADOS</th>
+      <th Colspan='6'></th>
+      </tr><tr>
+      <th>Direccion</th>
+      <th>Total flota</th>
+      <th>Tipo de vehiculo</th>
+      <th>Inspeccionadas</th>
+      <th>No aprobadas</th>
+      <th>Pendientes</th>
+      <th>Inspeccionadas en el mes</th>
+      <th>Avance</th>
+      </tr><tr><td>BAJA CALIFORNIA</td><td> </td><td> Torton: 11, Rabon: 0, Sencillo: 10, Camioneta: 0, Full: 0 </td><td>21 </td><td>0</td><td>=B21-D21</td><td>0</td><td>=+(B21-F21)/B21</td></tr><tr><td>BAJA CALIFORNIA SUR</td><td> </td><td> Torton: 3, Rabon: 0, Sencillo: 0, Camioneta: 0, Full: 0 </td><td>3 </td><td>0</td><td>=B22-D22</td><td>0</td><td>=+(B22-F22)/B22</td></tr><tr><td>CENTRO NTE</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 47, Camioneta: 0, Full: 2 </td><td>49 </td><td>4</td><td>=B23-D23</td><td>0</td><td>=+(B23-F23)/B23</td></tr><tr><td>GOLFO NORTE</td><td> </td><td> Torton: 5, Rabon: 0, Sencillo: 55, Camioneta: 0, Full: 29 </td><td>89 </td><td>1</td><td>=B24-D24</td><td>0</td><td>=+(B24-F24)/B24</td></tr><tr><td>GUANAJUATO</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 7, Camioneta: 0, Full: 0 </td><td>7 </td><td>0</td><td>=B25-D25</td><td>0</td><td>=+(B25-F25)/B25</td></tr><tr><td>GUERRERO-MORELOS</td><td> </td><td> Torton: 1, Rabon: 0, Sencillo: 1, Camioneta: 0, Full: 0 </td><td>2 </td><td>0</td><td>=B26-D26</td><td>0</td><td>=+(B26-F26)/B26</td></tr><tr><td>JALISCO-COLIMA-NAYARIT</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 134, Camioneta: 0, Full: 7 </td><td>141 </td><td>0</td><td>=B27-D27</td><td>0</td><td>=+(B27-F27)/B27</td></tr><tr><td>METRO</td><td> </td><td> Torton: 61, Rabon: 0, Sencillo: 208, Camioneta: 0, Full: 13 </td><td>282 </td><td>4</td><td>=B28-D28</td><td>0</td><td>=+(B28-F28)/B28</td></tr><tr><td>MICHOACAN</td><td> </td><td> Torton: 21, Rabon: 3, Sencillo: 15, Camioneta: 0, Full: 1 </td><td>40 </td><td>1</td><td>=B29-D29</td><td>0</td><td>=+(B29-F29)/B29</td></tr><tr><td>NORESTE</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 262, Camioneta: 0, Full: 4 </td><td>266 </td><td>23</td><td>=B30-D30</td><td>0</td><td>=+(B30-F30)/B30</td></tr><tr><td>OAXACA</td><td> </td><td> Torton: 5, Rabon: 7, Sencillo: 0, Camioneta: 0, Full: 0 </td><td>12 </td><td>6</td><td>=B31-D31</td><td>0</td><td>=+(B31-F31)/B31</td></tr><tr><td>PENINSULA</td><td> </td><td> Torton: 25, Rabon: 2, Sencillo: 159, Camioneta: 0, Full: 56 </td><td>242 </td><td>22</td><td>=B32-D32</td><td>0</td><td>=+(B32-F32)/B32</td></tr><tr><td>PUEBLA-TLAXCALA-VERACRUZ CENTRO</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 5, Camioneta: 0, Full: 0 </td><td>5 </td><td>0</td><td>=B33-D33</td><td>0</td><td>=+(B33-F33)/B33</td></tr><tr><td>VERACRUZ SUR-TABASCO-CHIAPAS</td><td> </td><td> Torton: 3, Rabon: 0, Sencillo: 13, Camioneta: 0, Full: 3 </td><td>19 </td><td>1</td><td>=B34-D34</td><td>6</td><td>=+(B34-F34)/B34</td></tr><tr>
+        <td colspan='7'><br></td>
+        </tr><tr>
+      <th>MATERIA PRIMA</th>
+      <th Colspan='6'></th>
+      </tr><tr>
+      <th>Direccion</th>
+      <th>Total flota</th>
+        <th>Tipo de vehiculo</th>
+      <th>Inspeccionadas</th>
+      <th>No aprobadas</th>
+      <th>Pendientes</th>
+      <th>Inspeccionadas en el mes</th>
+      <th>Avance</th>
+      </tr><tr><td>BAJA CALIFORNIA</td><td> </td><td> Torton: 4, Rabon: 0, Sencillo: 12, Camioneta: 0, Full: 2 </td><td>18 </td><td>0</td><td>=B38-D38</td><td>0</td><td>=+(B38-F38)/B38</td></tr><tr><td>CENTRO NTE</td><td> </td><td> Torton: 1, Rabon: 0, Sencillo: 40, Camioneta: 0, Full: 10 </td><td>51 </td><td>0</td><td>=B39-D39</td><td>0</td><td>=+(B39-F39)/B39</td></tr><tr><td>GOLFO NORTE</td><td> </td><td> Torton: 18, Rabon: 0, Sencillo: 85, Camioneta: 0, Full: 69 </td><td>172 </td><td>2</td><td>=B40-D40</td><td>0</td><td>=+(B40-F40)/B40</td></tr><tr><td>GUANAJUATO</td><td> </td><td> Torton: 3, Rabon: 0, Sencillo: 1, Camioneta: 0, Full: 1 </td><td>5 </td><td>1</td><td>=B41-D41</td><td>0</td><td>=+(B41-F41)/B41</td></tr><tr><td>JALISCO-COLIMA-NAYARIT</td><td> </td><td> Torton: 38, Rabon: 0, Sencillo: 86, Camioneta: 0, Full: 20 </td><td>144 </td><td>1</td><td>=B42-D42</td><td>0</td><td>=+(B42-F42)/B42</td></tr><tr><td>LAGUNA</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 18, Camioneta: 0, Full: 45 </td><td>63 </td><td>2</td><td>=B43-D43</td><td>0</td><td>=+(B43-F43)/B43</td></tr><tr><td>METRO</td><td> </td><td> Torton: 11, Rabon: 0, Sencillo: 135, Camioneta: 0, Full: 104 </td><td>250 </td><td>0</td><td>=B44-D44</td><td>0</td><td>=+(B44-F44)/B44</td></tr><tr><td>NORESTE</td><td> </td><td> Torton: 5, Rabon: 0, Sencillo: 50, Camioneta: 0, Full: 74 </td><td>129 </td><td>11</td><td>=B45-D45</td><td>0</td><td>=+(B45-F45)/B45</td></tr><tr><td>PUEBLA-TLAXCALA-VERACRUZ CENTRO</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 68, Camioneta: 0, Full: 16 </td><td>84 </td><td>16</td><td>=B46-D46</td><td>0</td><td>=+(B46-F46)/B46</td></tr><tr><td>SONORA-SINALOA</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 194, Camioneta: 0, Full: 109 </td><td>303 </td><td>10</td><td>=B47-D47</td><td>0</td><td>=+(B47-F47)/B47</td></tr><tr>
+        <td colspan='7'><br></td>
+        </tr><tr>
+      <th>ADITIVOS</th>
+      <th Colspan='6'></th>
+      </tr><tr>
+      <th>Direccion</th>
+      <th>Total flota</th>
+        <th>Tipo de vehiculo</th>
+      <th>Inspeccionadas</th>
+      <th>No aprobadas</th>
+      <th>Pendientes</th>
+      <th>Inspeccionadas en el mes</th>
+      <th>Avance</th>
+      </tr><tr><td>CENTRO NTE</td><td> </td><td> Torton: 2, Rabon: 0, Sencillo: 0, Camioneta: 0, Full: 0 </td><td>2 </td><td>0</td><td>=B51-D51</td><td>0</td><td>=+(B51-F51)/B51</td></tr><tr><td>METRO</td><td> </td><td> Torton: 33, Rabon: 6, Sencillo: 13, Camioneta: 0, Full: 13 </td><td>65 </td><td>1</td><td>=B52-D52</td><td>0</td><td>=+(B52-F52)/B52</td></tr><tr>
+        <td colspan='7'><br></td>
+        </tr><tr>
+      <th>SACOS</th>
+      <th Colspan='6'></th>
+      </tr><tr>
+      <th>Direccion</th>
+      <th>Total flota</th>
+      <th>Tipo de vehiculo</th>
+      <th>Inspeccionadas</th>
+      <th>No aprobadas</th>
+      <th>Pendientes</th>
+      <th>Inspeccionadas en el mes</th>
+      <th>Avance</th>
+      </tr><tr><td>BAJA CALIFORNIA</td><td> </td><td> Torton: 14, Rabon: 4, Sencillo: 21, Camioneta: 2, Full: 3 </td><td>44 </td><td>0</td><td>=B56-D56</td><td>0</td><td>=+(B56-F56)/B56</td></tr><tr><td>BAJA CALIFORNIA SUR</td><td> </td><td> Torton: 23, Rabon: 0, Sencillo: 54, Camioneta: 0, Full: 15 </td><td>92 </td><td>4</td><td>=B57-D57</td><td>0</td><td>=+(B57-F57)/B57</td></tr><tr><td>CENTRO NTE</td><td> </td><td> Torton: 79, Rabon: 7, Sencillo: 162, Camioneta: 3, Full: 78 </td><td>329 </td><td>23</td><td>=B58-D58</td><td>0</td><td>=+(B58-F58)/B58</td></tr><tr><td>GOLFO NORTE</td><td> </td><td> Torton: 78, Rabon: 4, Sencillo: 29, Camioneta: 0, Full: 42 </td><td>153 </td><td>2</td><td>=B59-D59</td><td>0</td><td>=+(B59-F59)/B59</td></tr><tr><td>GUANAJUATO</td><td> </td><td> Torton: 24, Rabon: 0, Sencillo: 3, Camioneta: 0, Full: 0 </td><td>27 </td><td>3</td><td>=B60-D60</td><td>0</td><td>=+(B60-F60)/B60</td></tr><tr><td>GUERRERO-MORELOS</td><td> </td><td> Torton: 81, Rabon: 116, Sencillo: 34, Camioneta: 1, Full: 2 </td><td>234 </td><td>16</td><td>=B61-D61</td><td>0</td><td>=+(B61-F61)/B61</td></tr><tr><td>JALISCO-COLIMA-NAYARIT</td><td> </td><td> Torton: 153, Rabon: 22, Sencillo: 139, Camioneta: 26, Full: 11 </td><td>351 </td><td>0</td><td>=B62-D62</td><td>0</td><td>=+(B62-F62)/B62</td></tr><tr><td>LAGUNA</td><td> </td><td> Torton: 29, Rabon: 2, Sencillo: 29, Camioneta: 0, Full: 13 </td><td>73 </td><td>5</td><td>=B63-D63</td><td>0</td><td>=+(B63-F63)/B63</td></tr><tr><td>METRO</td><td> </td><td> Torton: 82, Rabon: 48, Sencillo: 137, Camioneta: 80, Full: 52 </td><td>399 </td><td>3</td><td>=B64-D64</td><td>0</td><td>=+(B64-F64)/B64</td></tr><tr><td>MICHOACAN</td><td> </td><td> Torton: 46, Rabon: 0, Sencillo: 71, Camioneta: 0, Full: 5 </td><td>122 </td><td>0</td><td>=B65-D65</td><td>0</td><td>=+(B65-F65)/B65</td></tr><tr><td>NORESTE</td><td> </td><td> Torton: 45, Rabon: 2, Sencillo: 34, Camioneta: 1, Full: 35 </td><td>117 </td><td>11</td><td>=B66-D66</td><td>0</td><td>=+(B66-F66)/B66</td></tr><tr><td>OAXACA</td><td> </td><td> Torton: 88, Rabon: 199, Sencillo: 46, Camioneta: 0, Full: 1 </td><td>334 </td><td>98</td><td>=B67-D67</td><td>0</td><td>=+(B67-F67)/B67</td></tr><tr><td>PENINSULA</td><td> </td><td> Torton: 52, Rabon: 2, Sencillo: 50, Camioneta: 1, Full: 60 </td><td>165 </td><td>10</td><td>=B68-D68</td><td>0</td><td>=+(B68-F68)/B68</td></tr><tr><td>PUEBLA-TLAXCALA-VERACRUZ CENTRO</td><td> </td><td> Torton: 73, Rabon: 31, Sencillo: 212, Camioneta: 2, Full: 74 </td><td>392 </td><td>73</td><td>=B69-D69</td><td>0</td><td>=+(B69-F69)/B69</td></tr><tr><td>SONORA-SINALOA</td><td> </td><td> Torton: 64, Rabon: 4, Sencillo: 91, Camioneta: 1, Full: 24 </td><td>184 </td><td>29</td><td>=B70-D70</td><td>0</td><td>=+(B70-F70)/B70</td></tr><tr><td>VERACRUZ SUR-TABASCO-CHIAPAS</td><td> </td><td> Torton: 127, Rabon: 102, Sencillo: 57, Camioneta: 2, Full: 56 </td><td>344 </td><td>23</td><td>=B71-D71</td><td>2</td><td>=+(B71-F71)/B71</td></tr><tr>
+        <td colspan='7'><br></td>
+        </tr><tr>
+      <th>FIRSU</th>
+      <th Colspan='6'></th>
+      </tr><tr>
+      <th>Direccion</th>
+      <th>Total flota</th>
+      <th>Tipo de vehiculo</th>
+      <th>Inspeccionadas</th>
+      <th>No aprobadas</th>
+      <th>Pendientes</th>
+      <th>Inspeccionadas en el mes</th>
+      <th>Avance</th>
+      </tr><tr><td>CENTRO NTE</td><td> </td><td> Torton: 0, Rabon: 0, Sencillo: 24, Camioneta: 0, Full: 10 </td><td>34 </td><td>0</td><td>=B75-D75</td><td>0</td><td>=+(B75-F75)/B75</td></tr><tr><td>METRO</td><td> </td><td> Torton: 4, Rabon: 0, Sencillo: 77, Camioneta: 0, Full: 3 </td><td>84 </td><td>3</td><td>=B76-D76</td><td>0</td><td>=+(B76-F76)/B76</td></tr><tr><td>PUEBLA-TLAXCALA-VERACRUZ CENTRO</td><td> </td><td> Torton: 1, Rabon: 0, Sencillo: 9, Camioneta: 0, Full: 9 </td><td>19 </td><td>3</td><td>=B77-D77</td><td>0</td><td>=+(B77-F77)/B77</td></tr><tr>
+        <td colspan='7'><br></td>
+        </tr><tr><td>Total</td><td>=SUMA(+B4+B5+B6+B7+B8+B9+B10+B11+B12+B13+B14+B15+B16+B17+B21+B22+B23+B24+B25+B26+B27+B28+B29+B30+B31+B32+B33+B34+B38+B39+B40+B41+B42+B43+B44+B45+B46+B47+B51+B52+B56+B57+B58+B59+B60+B61+B62+B63+B64+B65+B66+B67+B68+B69+B70+B71+B75+B76+B77) </td><td></td><td>=SUMA(+D4+D5+D6+D7+D8+D9+D10+D11+D12+D13+D14+D15+D16+D17+D21+D22+D23+D24+D25+D26+D27+D28+D29+D30+D31+D32+D33+D34+D38+D39+D40+D41+D42+D43+D44+D45+D46+D47+D51+D52+D56+D57+D58+D59+D60+D61+D62+D63+D64+D65+D66+D67+D68+D69+D70+D71+D75+D76+D77) </td><td>=SUMA(+E4+E5+E6+E7+E8+E9+E10+E11+E12+E13+E14+E15+E16+E17+E21+E22+E23+E24+E25+E26+E27+E28+E29+E30+E31+E32+E33+E34+E38+E39+E40+E41+E42+E43+E44+E45+E46+E47+E51+E52+E56+E57+E58+E59+E60+E61+E62+E63+E64+E65+E66+E67+E68+E69+E70+E71+E75+E76+E77)</td><td>=SUMA(+F4+F5+F6+F7+F8+F9+F10+F11+F12+F13+F14+F15+F16+F17+F21+F22+F23+F24+F25+F26+F27+F28+F29+F30+F31+F32+F33+F34+F38+F39+F40+F41+F42+F43+F44+F45+F46+F47+F51+F52+F56+F57+F58+F59+F60+F61+F62+F63+F64+F65+F66+F67+F68+F69+F70+F71+F75+F76+F77)</td><td>=SUMA(+G4+G5+G6+G7+G8+G9+G10+G11+G12+G13+G14+G15+G16+G17+G21+G22+G23+G24+G25+G26+G27+G28+G29+G30+G31+G32+G33+G34+G38+G39+G40+G41+G42+G43+G44+G45+G46+G47+G51+G52+G56+G57+G58+G59+G60+G61+G62+G63+G64+G65+G66+G67+G68+G69+G70+G71+G75+G76+G77)</td><td>=+(B79-F79)/B79</td></tr></table>

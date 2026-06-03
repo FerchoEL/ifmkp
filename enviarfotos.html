@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>Enviar fotos</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta charset="UTF-8">
+        <meta http-equiv="x-ua-compatible" content="ie-edge">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="row main">
+                <div class="main-login main-center">  
+        <!-- The data encoding type, enctype, MUST be specified as below -->
+                    <form enctype="multipart/form-data" action="fotos.php" method="POST">
+                        <div class="form-group">
+                            <label for="img_cer_FM" class="cols-sm-2 control-label">Certificado de condiciones fisico-mecánicas: </label>
+                            <div class="cols-sm-10 ">	
+                                <button name="boton_cer_FM" id="boton_cer_FM"  onclick="document.getElementById('img_cer_FM').click();document.getElementById('img_cer_FM').required = true;"  class="form-control btn btn-primary btn-lg btn-block login-button">
+                                    <i class="fa fa-camera"></i>Certificado de condiciones fisico-mecánica
+                                </button>
+                                <input type="file" id="img_cer_FM" name="img_cer_FM" style="position:relative; z-index:-1 ;left: 0px; top: -15px;">
+                            </div>
+                        </div>
+                        <div class="form-group col-sm-6">
+                                <label  class="cols-sm-2 control-label" for="ini_cer_FM">Start date:</label>
+                                <input type="date" id="ini_cer_FM" name="ini_cer_FM"  value="2018-07-22" min="2018-01-01" max="2018-12-31" class="form-control">
+                            
+                        </div>
+                        <div class="form-group col-sm-6">
+                                <label  class="cols-sm-2 control-label" for="fin_cer_FM">Start date:</label>
+                                <input type="date" id="fin_cer_FM" name="fin_cer_FM"  value="2018-07-22" min="2018-01-01" max="2018-12-31" class="form-control">
+                            
+                        </div>  
+                    <!-- -->      
+                        <div class="form-group">
+                            <label for="img_pol_seg" class="cols-sm-2 control-label">Póliza de seguras (Daños a terceros): </label>
+                            <div class="cols-sm-10 ">	
+                                <button name="boton_pol_seg" id="boton_pol_seg"  onclick="document.getElementById('img_pol_seg').click();document.getElementById('img_pol_seg').required = true;"  class="form-control btn btn-primary btn-lg btn-block login-button">
+                                    <i class="fa fa-camera"></i>Póliza de seguras (Daños a terceros)
+                                </button>
+                                <input type="file" id="img_pol_seg" name="img_pol_seg"  style="position:relative; z-index:-1 ;left: 0px; top: -15px;">
+                            </div>
+                        </div>
+                        <div class="form-group col-sm-6">
+                            <label  class="cols-sm-2 control-label" for="ini_pol_seg">Start date:</label>
+                            <input type="date" id="ini_pol_seg" name="ini_pol_seg"  value="2018-07-22" min="2018-01-01" max="2018-12-31" class="form-control">
+                        
+                        </div>
+                        <div class="form-group col-sm-6">
+                                <label  class="cols-sm-2 control-label" for="fin_pol_seg">Start date:</label>
+                                <input type="date" id="fin_pol_seg" name="fin_pol_seg"  value="2018-07-22" min="2018-01-01" max="2018-12-31" class="form-control">
+                            
+                        </div> 
+                    <!-- -->    
+                        <div class="form-group">
+                            <label for="img_cer_Nem" class="cols-sm-2 control-label">Certificado no emisiones:  </label>
+                            <div class="cols-sm-10 ">	
+                                <button name="boton" id="continuar"  onclick="document.getElementById('img_cer_Nem').click();document.getElementById('img_cer_Nem').required = true;"  class="form-control btn btn-primary btn-lg btn-block login-button">
+                                    <i class="fa fa-camera"></i>Certificado no emisiones
+                                </button>
+                                <input type="file" id="img_cer_Nem" name="img_cer_Nem" style="position:relative; z-index:-1 ;left: 0px; top: -15px;">
+                            </div>
+                        </div>
+                        <div class="form-group col-sm-6">
+                            <label  class="cols-sm-2 control-label" for="ini_cer_Nem">Start date:</label>
+                            <input type="date" id="ini_cer_Nem" name="ini_cer_Nem"  value="2018-07-22" min="2018-01-01" max="2018-12-31" class="form-control">
+                        
+                        </div>
+                        <div class="form-group col-sm-6">
+                                <label  class="cols-sm-2 control-label" for="fin_cer_Nem"">Start date:</label>
+                                <input type="date" id="fin_cer_Nem" name="fin_cer_Nem"  value="2018-07-22" min="2018-01-01" max="2018-12-31" class="form-control">
+                            
+                        </div> 
+                    <!-- -->    
+                        <div class="form-group">
+                            <label for="img_Mtto" class="cols-sm-2 control-label">Certificado mantenimiento:  </label>
+                            <div class="cols-sm-10 ">	
+                                <button name="boton" id="continuar"  onclick="document.getElementById('img_Mtto').click();document.getElementById('img_Mtto').required = true;"  class="form-control btn btn-primary btn-lg btn-block login-button">
+                                    <i class="fa fa-camera"></i>Certificado mantenimiento
+                                </button>
+                                <input type="file" id="img_Mtto" name="img_Mtto"  style="position:relative; z-index:-1 ;left: 0px; top: -15px;">
+                            </div>
+                        </div>
+                        <div class="form-group col-sm-6">
+                            <label  class="cols-sm-2 control-label" for="ini_Mtto">Start date:</label>
+                            <input type="date" id="ini_Mtto" name="ini_Mtto"  value="2018-07-22" min="2018-01-01" max="2018-12-31" class="form-control">
+                        
+                        </div>
+                        <div class="form-group col-sm-6">
+                                <label  class="cols-sm-2 control-label" for="fin_Mtto"">Start date:</label>
+                                <input type="date" id="fin_Mtto" name="fin_Mtto"  value="2018-07-22" min="2018-01-01" max="2018-12-31" class="form-control">
+                            
+                        </div> 
+                    <!-- -->
+                        <div class="form-group">
+                            <input type="submit" value="Send File" class=" btn btn-primary btn-lg btn-block login-button" id="continuar"/ />
+                        </div>
+                    </form>        
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

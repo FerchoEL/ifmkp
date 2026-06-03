@@ -1,0 +1,18 @@
+{
+  "name": "verif",
+  "version": "1.0.0",
+  "description": "",
+  "main": "moment.js",
+  "scripts": {
+    "test": "PLAYWRIGHT_BROWSERS_PATH=0 playwright test",
+    "test:headed": "PLAYWRIGHT_BROWSERS_PATH=0 playwright test --headed",
+    "test:ui": "PLAYWRIGHT_BROWSERS_PATH=0 playwright test --ui",
+    "playwright:install": "PLAYWRIGHT_BROWSERS_PATH=0 playwright install chromium"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0"
+  }
+}

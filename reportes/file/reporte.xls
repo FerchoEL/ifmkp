@@ -1,0 +1,97 @@
+<table border='1' class='table_design' id='report_ins_x_dir'><tr>
+      <th Colspan='2'></th>
+      <th>ULT. 3 MESES</th>
+      <th Colspan='4'></th>
+      
+      </tr><tr>
+      <th>GRANEL</th>
+      <th Colspan='6'></th>
+      </tr><tr>
+      <th>Direccion</th>
+      <th>Total flota</th>
+      <th>Inspeccionadas</th>
+      <th>No aprobadas</th>
+      <th>Pendientes</th>
+      <th>Inspeccionadas en el mes</th>
+      <th>Avance</th>
+      </tr><tr><td>BAJA CALIFORNIA</td><td> </td><td>16 </td><td>0</td><td>=B4-C4</td><td>5</td><td>=+(B4-E4)/B4</td></tr><tr><td>GOLFO NORTE</td><td> </td><td>26 </td><td>0</td><td>=B5-C5</td><td>16</td><td>=+(B5-E5)/B5</td></tr><tr><td>GUANAJUATO</td><td> </td><td>8 </td><td>0</td><td>=B6-C6</td><td>3</td><td>=+(B6-E6)/B6</td></tr><tr><td>JALISCO-COLIMA-NAYARIT</td><td> </td><td>18 </td><td>0</td><td>=B7-C7</td><td>6</td><td>=+(B7-E7)/B7</td></tr><tr><td>LAGUNA</td><td> </td><td>21 </td><td>1</td><td>=B8-C8</td><td>6</td><td>=+(B8-E8)/B8</td></tr><tr><td>METRO</td><td> </td><td>48 </td><td>0</td><td>=B9-C9</td><td>22</td><td>=+(B9-E9)/B9</td></tr><tr><td>MICHOACAN</td><td> </td><td>7 </td><td>0</td><td>=B10-C10</td><td>2</td><td>=+(B10-E10)/B10</td></tr><tr><td>NORESTE</td><td> </td><td>52 </td><td>15</td><td>=B11-C11</td><td>9</td><td>=+(B11-E11)/B11</td></tr><tr><td>OAXACA</td><td> </td><td>16 </td><td>2</td><td>=B12-C12</td><td>4</td><td>=+(B12-E12)/B12</td></tr><tr><td>PENINSULA</td><td> </td><td>50 </td><td>14</td><td>=B13-C13</td><td>18</td><td>=+(B13-E13)/B13</td></tr><tr><td>PUEBLA-TLAXCALA-VERACRUZ CENTRO</td><td> </td><td>33 </td><td>7</td><td>=B14-C14</td><td>9</td><td>=+(B14-E14)/B14</td></tr><tr><td>SONORA-SINALOA</td><td> </td><td>8 </td><td>1</td><td>=B15-C15</td><td>1</td><td>=+(B15-E15)/B15</td></tr><tr><td>VERACRUZ SUR-TABASCO-CHIAPAS</td><td> </td><td>45 </td><td>2</td><td>=B16-C16</td><td>11</td><td>=+(B16-E16)/B16</td></tr><tr>
+        <td colspan='7'><br></td>
+        </tr><tr>
+      <th>AGREGADOS</th>
+      <th Colspan='6'></th>
+      </tr><tr>
+      <th>Direccion</th>
+      <th>Total flota</th>
+      <th>Inspeccionadas</th>
+      <th>No aprobadas</th>
+      <th>Pendientes</th>
+      <th>Inspeccionadas en el mes</th>
+      <th>Avance</th>
+      </tr><tr><td>BAJA CALIFORNIA</td><td> </td><td>39 </td><td>0</td><td>=B20-C20</td><td>10</td><td>=+(B20-E20)/B20</td></tr><tr><td>BAJA CALIFORNIA SUR</td><td> </td><td>5 </td><td>0</td><td>=B21-C21</td><td>0</td><td>=+(B21-E21)/B21</td></tr><tr><td>CENTRO NTE</td><td> </td><td>39 </td><td>5</td><td>=B22-C22</td><td>0</td><td>=+(B22-E22)/B22</td></tr><tr><td>GOLFO NORTE</td><td> </td><td>19 </td><td>0</td><td>=B23-C23</td><td>11</td><td>=+(B23-E23)/B23</td></tr><tr><td>GUANAJUATO</td><td> </td><td>9 </td><td>0</td><td>=B24-C24</td><td>3</td><td>=+(B24-E24)/B24</td></tr><tr><td>GUERRERO-MORELOS</td><td> </td><td>57 </td><td>6</td><td>=B25-C25</td><td>22</td><td>=+(B25-E25)/B25</td></tr><tr><td>JALISCO-COLIMA-NAYARIT</td><td> </td><td>42 </td><td>1</td><td>=B26-C26</td><td>14</td><td>=+(B26-E26)/B26</td></tr><tr><td>LAGUNA</td><td> </td><td>1 </td><td>0</td><td>=B27-C27</td><td>0</td><td>=+(B27-E27)/B27</td></tr><tr><td>METRO</td><td> </td><td>214 </td><td>2</td><td>=B28-C28</td><td>67</td><td>=+(B28-E28)/B28</td></tr><tr><td>MICHOACAN</td><td> </td><td>32 </td><td>0</td><td>=B29-C29</td><td>6</td><td>=+(B29-E29)/B29</td></tr><tr><td>NORESTE</td><td> </td><td>230 </td><td>39</td><td>=B30-C30</td><td>61</td><td>=+(B30-E30)/B30</td></tr><tr><td>OAXACA</td><td> </td><td>9 </td><td>0</td><td>=B31-C31</td><td>2</td><td>=+(B31-E31)/B31</td></tr><tr><td>PENINSULA</td><td> </td><td>142 </td><td>99</td><td>=B32-C32</td><td>64</td><td>=+(B32-E32)/B32</td></tr><tr><td>PUEBLA-TLAXCALA-VERACRUZ CENTRO</td><td> </td><td>28 </td><td>1</td><td>=B33-C33</td><td>3</td><td>=+(B33-E33)/B33</td></tr><tr><td>VERACRUZ SUR-TABASCO-CHIAPAS</td><td> </td><td>26 </td><td>10</td><td>=B34-C34</td><td>3</td><td>=+(B34-E34)/B34</td></tr><tr>
+        <td colspan='7'><br></td>
+        </tr><tr>
+      <th>MATERIA PRIMA</th>
+      <th Colspan='6'></th>
+      </tr><tr>
+      <th>Direccion</th>
+      <th>Total flota</th>
+      <th>Inspeccionadas</th>
+      <th>No aprobadas</th>
+      <th>Pendientes</th>
+      <th>Inspeccionadas en el mes</th>
+      <th>Avance</th>
+      </tr><tr><td>BAJA CALIFORNIA</td><td> </td><td>6 </td><td>0</td><td>=B38-C38</td><td>1</td><td>=+(B38-E38)/B38</td></tr><tr><td>CENTRO NTE</td><td> </td><td>39 </td><td>4</td><td>=B39-C39</td><td>13</td><td>=+(B39-E39)/B39</td></tr><tr><td>GOLFO NORTE</td><td> </td><td>297 </td><td>11</td><td>=B40-C40</td><td>77</td><td>=+(B40-E40)/B40</td></tr><tr><td>GUANAJUATO</td><td> </td><td>2 </td><td>0</td><td>=B41-C41</td><td>0</td><td>=+(B41-E41)/B41</td></tr><tr><td>JALISCO-COLIMA-NAYARIT</td><td> </td><td>188 </td><td>0</td><td>=B42-C42</td><td>71</td><td>=+(B42-E42)/B42</td></tr><tr><td>LAGUNA</td><td> </td><td>16 </td><td>0</td><td>=B43-C43</td><td>5</td><td>=+(B43-E43)/B43</td></tr><tr><td>METRO</td><td> </td><td>296 </td><td>6</td><td>=B44-C44</td><td>83</td><td>=+(B44-E44)/B44</td></tr><tr><td>NORESTE</td><td> </td><td>265 </td><td>13</td><td>=B45-C45</td><td>86</td><td>=+(B45-E45)/B45</td></tr><tr><td>PENINSULA</td><td> </td><td>49 </td><td>21</td><td>=B46-C46</td><td>10</td><td>=+(B46-E46)/B46</td></tr><tr><td>PUEBLA-TLAXCALA-VERACRUZ CENTRO</td><td> </td><td>62 </td><td>2</td><td>=B47-C47</td><td>22</td><td>=+(B47-E47)/B47</td></tr><tr><td>SONORA-SINALOA</td><td> </td><td>227 </td><td>24</td><td>=B48-C48</td><td>55</td><td>=+(B48-E48)/B48</td></tr><tr>
+        <td colspan='7'><br></td>
+        </tr><tr>
+      <th>ADITIVOS</th>
+      <th Colspan='6'></th>
+      </tr><tr>
+      <th>Direccion</th>
+      <th>Total flota</th>
+      <th>Inspeccionadas</th>
+      <th>No aprobadas</th>
+      <th>Pendientes</th>
+      <th>Inspeccionadas en el mes</th>
+      <th>Avance</th>
+      </tr><tr><td>METRO</td><td> </td><td>62 </td><td>3</td><td>=B52-C52</td><td>23</td><td>=+(B52-E52)/B52</td></tr><tr>
+        <td colspan='7'><br></td>
+        </tr><tr>
+      <th>SACOS</th>
+      <th Colspan='6'></th>
+      </tr><tr>
+      <th>Direccion</th>
+      <th>Total flota</th>
+      <th>Inspeccionadas</th>
+      <th>No aprobadas</th>
+      <th>Pendientes</th>
+      <th>Inspeccionadas en el mes</th>
+      <th>Avance</th>
+      </tr><tr><td>BAJA CALIFORNIA</td><td> </td><td>44 </td><td>0</td><td>=B56-C56</td><td>21</td><td>=+(B56-E56)/B56</td></tr><tr><td>BAJA CALIFORNIA SUR</td><td> </td><td>63 </td><td>2</td><td>=B57-C57</td><td>1</td><td>=+(B57-E57)/B57</td></tr><tr><td>CENTRO NTE</td><td> </td><td>255 </td><td>22</td><td>=B58-C58</td><td>76</td><td>=+(B58-E58)/B58</td></tr><tr><td>GOLFO NORTE</td><td> </td><td>164 </td><td>2</td><td>=B59-C59</td><td>61</td><td>=+(B59-E59)/B59</td></tr><tr><td>GUANAJUATO</td><td> </td><td>23 </td><td>0</td><td>=B60-C60</td><td>7</td><td>=+(B60-E60)/B60</td></tr><tr><td>GUERRERO-MORELOS</td><td> </td><td>311 </td><td>41</td><td>=B61-C61</td><td>96</td><td>=+(B61-E61)/B61</td></tr><tr><td>JALISCO-COLIMA-NAYARIT</td><td> </td><td>305 </td><td>2</td><td>=B62-C62</td><td>92</td><td>=+(B62-E62)/B62</td></tr><tr><td>LAGUNA</td><td> </td><td>74 </td><td>3</td><td>=B63-C63</td><td>16</td><td>=+(B63-E63)/B63</td></tr><tr><td>METRO</td><td> </td><td>281 </td><td>16</td><td>=B64-C64</td><td>102</td><td>=+(B64-E64)/B64</td></tr><tr><td>MICHOACAN</td><td> </td><td>90 </td><td>1</td><td>=B65-C65</td><td>20</td><td>=+(B65-E65)/B65</td></tr><tr><td>NORESTE</td><td> </td><td>132 </td><td>22</td><td>=B66-C66</td><td>46</td><td>=+(B66-E66)/B66</td></tr><tr><td>OAXACA</td><td> </td><td>364 </td><td>47</td><td>=B67-C67</td><td>142</td><td>=+(B67-E67)/B67</td></tr><tr><td>PENINSULA</td><td> </td><td>258 </td><td>46</td><td>=B68-C68</td><td>87</td><td>=+(B68-E68)/B68</td></tr><tr><td>PUEBLA-TLAXCALA-VERACRUZ CENTRO</td><td> </td><td>420 </td><td>49</td><td>=B69-C69</td><td>93</td><td>=+(B69-E69)/B69</td></tr><tr><td>SONORA-SINALOA</td><td> </td><td>234 </td><td>32</td><td>=B70-C70</td><td>85</td><td>=+(B70-E70)/B70</td></tr><tr><td>VERACRUZ SUR-TABASCO-CHIAPAS</td><td> </td><td>299 </td><td>19</td><td>=B71-C71</td><td>57</td><td>=+(B71-E71)/B71</td></tr><tr>
+        <td colspan='7'><br></td>
+        </tr><tr>
+      <th>CONTENEDORES</th>
+      <th Colspan='6'></th>
+      </tr><tr>
+      <th>Direccion</th>
+      <th>Total flota</th>
+      <th>Inspeccionadas</th>
+      <th>No aprobadas</th>
+      <th>Pendientes</th>
+      <th>Inspeccionadas en el mes</th>
+      <th>Avance</th>
+      </tr><tr><td>METRO</td><td> </td><td>2 </td><td>1</td><td>=B75-C75</td><td>2</td><td>=+(B75-E75)/B75</td></tr><tr>
+        <td colspan='7'><br></td>
+        </tr><tr>
+      <th>FIRSU</th>
+      <th Colspan='6'></th>
+      </tr><tr>
+      <th>Direccion</th>
+      <th>Total flota</th>
+      <th>Inspeccionadas</th>
+      <th>No aprobadas</th>
+      <th>Pendientes</th>
+      <th>Inspeccionadas en el mes</th>
+      <th>Avance</th>
+      </tr><tr><td>CENTRO NTE</td><td> </td><td>37 </td><td>0</td><td>=B79-C79</td><td>19</td><td>=+(B79-E79)/B79</td></tr><tr><td>METRO</td><td> </td><td>68 </td><td>0</td><td>=B80-C80</td><td>17</td><td>=+(B80-E80)/B80</td></tr><tr><td>NORESTE</td><td> </td><td>1 </td><td>0</td><td>=B81-C81</td><td>0</td><td>=+(B81-E81)/B81</td></tr><tr><td>PUEBLA-TLAXCALA-VERACRUZ CENTRO</td><td> </td><td>18 </td><td>5</td><td>=B82-C82</td><td>5</td><td>=+(B82-E82)/B82</td></tr><tr>
+        <td colspan='7'><br></td>
+        </tr><tr><td>Total</td><td>=SUMA(+B4+B5+B6+B7+B8+B9+B10+B11+B12+B13+B14+B15+B16+B20+B21+B22+B23+B24+B25+B26+B27+B28+B29+B30+B31+B32+B33+B34+B38+B39+B40+B41+B42+B43+B44+B45+B46+B47+B48+B52+B56+B57+B58+B59+B60+B61+B62+B63+B64+B65+B66+B67+B68+B69+B70+B71+B75+B79+B80+B81+B82) </td><td>=SUMA(+C4+C5+C6+C7+C8+C9+C10+C11+C12+C13+C14+C15+C16+C20+C21+C22+C23+C24+C25+C26+C27+C28+C29+C30+C31+C32+C33+C34+C38+C39+C40+C41+C42+C43+C44+C45+C46+C47+C48+C52+C56+C57+C58+C59+C60+C61+C62+C63+C64+C65+C66+C67+C68+C69+C70+C71+C75+C79+C80+C81+C82) </td><td>=SUMA(+D4+D5+D6+D7+D8+D9+D10+D11+D12+D13+D14+D15+D16+D20+D21+D22+D23+D24+D25+D26+D27+D28+D29+D30+D31+D32+D33+D34+D38+D39+D40+D41+D42+D43+D44+D45+D46+D47+D48+D52+D56+D57+D58+D59+D60+D61+D62+D63+D64+D65+D66+D67+D68+D69+D70+D71+D75+D79+D80+D81+D82)</td><td>=SUMA(+E4+E5+E6+E7+E8+E9+E10+E11+E12+E13+E14+E15+E16+E20+E21+E22+E23+E24+E25+E26+E27+E28+E29+E30+E31+E32+E33+E34+E38+E39+E40+E41+E42+E43+E44+E45+E46+E47+E48+E52+E56+E57+E58+E59+E60+E61+E62+E63+E64+E65+E66+E67+E68+E69+E70+E71+E75+E79+E80+E81+E82)</td><td>=SUMA(+F4+F5+F6+F7+F8+F9+F10+F11+F12+F13+F14+F15+F16+F20+F21+F22+F23+F24+F25+F26+F27+F28+F29+F30+F31+F32+F33+F34+F38+F39+F40+F41+F42+F43+F44+F45+F46+F47+F48+F52+F56+F57+F58+F59+F60+F61+F62+F63+F64+F65+F66+F67+F68+F69+F70+F71+F75+F79+F80+F81+F82)</td><td>=+(B84-E84)/B84</td></tr></table>
