@@ -85,7 +85,13 @@ class Auth
         $repository = new UserRepository();
         $user = $repository->findByUsername($username);
 
-        if (!$user || (string) $user['activo'] !== '1') {
+        if (!$user) {
+            error_log('Auth: usuario no encontrado o tabla incompatible para el login.');
+            return null;
+        }
+
+        if (!self::isActiveUser($user['activo'] ?? null)) {
+            error_log('Auth: usuario encontrado pero marcado como inactivo.');
             return null;
         }
 
@@ -98,6 +104,7 @@ class Auth
         );
 
         if (!$verified) {
+            error_log('Auth: contraseña incorrecta para el usuario "' . $username . '".');
             return null;
         }
 
@@ -154,5 +161,20 @@ class Auth
         }
 
         return false;
+    }
+
+    private static function isActiveUser($value): bool
+    {
+        if ($value === null) {
+            return false;
+        }
+
+        if (is_bool($value)) {
+            return $value;
+        }
+
+        $normalized = strtoupper(trim((string) $value));
+
+        return in_array($normalized, ['1', 'SI', 'SÍ', 'TRUE', 'ACTIVO', 'A', 'Y', 'YES'], true);
     }
 }
