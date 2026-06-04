@@ -2,6 +2,53 @@
 
 class Auth
 {
+    public static function verifyPassword(string $plainPassword, ?string $storedPassword): bool
+    {
+        $storedPassword = self::normalizeStoredPassword($storedPassword);
+
+        if ($plainPassword === '' || $storedPassword === '') {
+            return false;
+        }
+
+        if (self::isHashedPassword($storedPassword)) {
+            return password_verify($plainPassword, $storedPassword);
+        }
+
+        if (!hash_equals($storedPassword, $plainPassword)) {
+            return false;
+        }
+
+        return true;
+    }
+
+    public static function verifyPasswordAndMigrate(string $plainPassword, ?string $storedPassword, UserRepository $repository, int $userId): bool
+    {
+        $storedPassword = self::normalizeStoredPassword($storedPassword);
+
+        if ($plainPassword === '' || $storedPassword === '') {
+            return false;
+        }
+
+        if (self::isHashedPassword($storedPassword)) {
+            return password_verify($plainPassword, $storedPassword);
+        }
+
+        if (!hash_equals($storedPassword, $plainPassword)) {
+            return false;
+        }
+
+        $hash = password_hash($plainPassword, PASSWORD_BCRYPT);
+        if (is_string($hash) && $hash !== '') {
+            if (!$repository->updatePassword($userId, $hash)) {
+                error_log('Auth: no fue posible migrar la contraseña legacy del usuario ID ' . $userId . '.');
+            }
+        } else {
+            error_log('Auth: no fue posible generar un hash bcrypt para el usuario ID ' . $userId . '.');
+        }
+
+        return true;
+    }
+
     public static function check(): bool
     {
         return Session::get('auth.user_id') !== null;
@@ -42,15 +89,13 @@ class Auth
             return null;
         }
 
-        $stored = (string) $user['password'];
-        $verified = password_verify($password, $stored);
-
-        if (!$verified && hash_equals($stored, $password)) {
-            $hash = password_hash($password, PASSWORD_BCRYPT);
-            $repository->updatePassword((int) $user['id_Usuario'], $hash);
-            $user['password'] = $hash;
-            $verified = true;
-        }
+        $stored = $user['password'] ?? null;
+        $verified = self::verifyPasswordAndMigrate(
+            $password,
+            is_string($stored) ? $stored : null,
+            $repository,
+            (int) $user['id_Usuario']
+        );
 
         if (!$verified) {
             return null;
@@ -87,5 +132,27 @@ class Auth
     {
         Session::destroy();
     }
-}
 
+    private static function normalizeStoredPassword(?string $storedPassword): string
+    {
+        return is_string($storedPassword) ? $storedPassword : '';
+    }
+
+    private static function isHashedPassword(string $storedPassword): bool
+    {
+        if ($storedPassword === '') {
+            return false;
+        }
+
+        $info = password_get_info($storedPassword);
+        if (($info['algo'] ?? 0) !== 0) {
+            return true;
+        }
+
+        if (preg_match('/^\$2[aby]\$\d{2}\$/', $storedPassword) === 1) {
+            error_log('Auth: la contraseña almacenada parece un hash bcrypt truncado o inválido.');
+        }
+
+        return false;
+    }
+}

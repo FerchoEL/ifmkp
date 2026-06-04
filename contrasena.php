@@ -17,11 +17,6 @@ function h($value)
     return htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8');
 }
 
-function isLegacyPlainPassword(string $stored): bool
-{
-    return $stored !== '' && !preg_match('/^\$2[aby]\$/', $stored);
-}
-
 $repository = new UserRepository();
 $mensaje = '';
 $error = '';
@@ -50,13 +45,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['Guardar'])) {
         $error = 'La nueva contraseña y la confirmación no coinciden.';
     } else {
         $storedPassword = (string)($userData['password'] ?? '');
-        $passwordValida = false;
-
-        if ($storedPassword !== '' && password_verify($passwordActual, $storedPassword)) {
-            $passwordValida = true;
-        } elseif ($storedPassword !== '' && isLegacyPlainPassword($storedPassword) && hash_equals($storedPassword, $passwordActual)) {
-            $passwordValida = true;
-        }
+        $passwordValida = Auth::verifyPassword($passwordActual, $storedPassword);
 
         if (!$passwordValida) {
             $error = 'La contraseña actual no es correcta.';
