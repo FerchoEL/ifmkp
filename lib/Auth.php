@@ -135,6 +135,36 @@ class Auth
         exit;
     }
 
+    public static function isAdmin(): bool
+    {
+        $user = self::user();
+        if (!is_array($user)) {
+            return false;
+        }
+
+        $tipo = trim((string) ($user['tipo'] ?? ''));
+        if ($tipo === '0') {
+            return true;
+        }
+
+        $normalized = strtolower($tipo);
+
+        return in_array($normalized, ['admin', 'administrador', 'administrator', 'root', 'superadmin', 'super usuario', 'superusuario'], true);
+    }
+
+    public static function requireAdmin(): void
+    {
+        self::requireAuth();
+
+        if (self::isAdmin()) {
+            return;
+        }
+
+        http_response_code(403);
+        echo 'Acceso restringido.';
+        exit;
+    }
+
     public static function logout(): void
     {
         Session::destroy();

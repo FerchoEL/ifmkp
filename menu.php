@@ -73,13 +73,15 @@ if ($ubicacion_actual === '') {
                   <option value="12">Subir fotografía de documentos</option>
                   <option value="13">Consultar documentos</option>
                   <option value="14">Consultar verificaciones capturadas</option>
-
-                  <?php if (!$tipo): ?>
-                    <option value="8">Reporte Historico de Componentes Registrados</option>
-                    <option value="9">Reporte Historico de Verificaciones Realizadas</option>
-                  <?php else: ?>
-                    <option value="10">Reportes</option>
+                  <?php if (Auth::isAdmin()): ?>
+                    <option value="15">Usuarios</option>
                   <?php endif; ?>
+<?php if ((int)$tipo === 0 || (int)$tipo === 1): ?>
+    <option value="10">Reportes</option>
+<?php else: ?>
+    <option value="8">Reporte Historico de Componentes Registrados</option>
+    <option value="9">Reporte Historico de Verificaciones Realizadas</option>
+<?php endif; ?>
                 </select>
               </div>
             </div>

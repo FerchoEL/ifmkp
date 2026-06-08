@@ -64,6 +64,9 @@ switch ($opc) {
     case "14":
         $menu = "consultar_verificacion.php";
         break;
+    case "15":
+        $menu = "usuarios.php";
+        break;
     default:
         $menu = "";
         break;
